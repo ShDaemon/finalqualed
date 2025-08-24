@@ -37,8 +37,6 @@
   --sidebar-accent-foreground: oklch(1 0 0); /* #ffffff */
   --sidebar-border: oklch(0.92 0.01 264); /* #e2e8f0 */
   --sidebar-ring: oklch(0.55 0.15 166); /* #10b981 */
-  --font-playfair: "Playfair Display", serif;
-  --font-source-sans: "Source Sans Pro", sans-serif;
 }
 
 .dark {
@@ -77,9 +75,9 @@
 }
 
 @theme inline {
-  --font-serif: var(--font-playfair);
-  --font-sans: var(--font-source-sans);
-  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
